@@ -1,0 +1,279 @@
+/* ==========================================================
+   salehshahriar.com — one stylesheet for every page.
+   Colours live in the :root block below. Change them there.
+   ========================================================== */
+
+:root {
+  --paper: #f1f4f8;       /* page background: light grey */
+  --ink: #142033;         /* main text */
+  --muted: #4f5d70;       /* quieter text */
+  --rule: #d5dce5;        /* thin dividing lines */
+  --grid: #e3e8ef;        /* graph-paper lines in the plots */
+  --grid-major: #cdd5e0;
+  --lithium: #b0172f;     /* the one accent: lithium's flame red */
+  --soft: #e6ebf2;        /* panel behind the sign-up box */
+  --focus: #1d5fd1;       /* keyboard focus ring */
+  --serif: "STIX Two Text", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --measure: 66ch;        /* longest comfortable line of text */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0e141b;
+    --ink: #e7ecf2;
+    --muted: #a3afbd;
+    --rule: #263241;
+    --grid: #151e28;
+    --grid-major: #223040;
+    --lithium: #ff7086;
+    --soft: #141c25;
+    --focus: #8fb4ff;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.62;
+  text-rendering: optimizeLegibility;
+}
+
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { color: var(--lithium); }
+
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+
+.skip { position: absolute; left: -999px; top: 0; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 10; padding: 0.5rem 0.75rem; background: var(--paper); }
+
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+
+/* ---------- Header ---------- */
+
+.site-header { border-bottom: 1px solid var(--rule); }
+
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.site-name { font-family: var(--sans); font-size: 1rem; font-weight: 700; text-decoration: none; }
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover,
+.site-nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; }
+
+/* ---------- Sections ---------- */
+
+main section { padding: 2.75rem 0; border-top: 1px solid var(--rule); }
+
+h1, h2, h3 { font-weight: 600; }
+h2 { margin: 0 0 1.25rem; font-size: 1.65rem; line-height: 1.2; }
+h3 { margin: 0 0 0.3rem; font-size: 1.2rem; line-height: 1.3; }
+p { max-width: var(--measure); margin: 0 0 1rem; }
+
+/* On wide screens the section title sits in a left column. */
+.section-grid { display: grid; gap: 1rem 3rem; }
+
+@media (min-width: 56rem) {
+  .section-grid { grid-template-columns: 13rem minmax(0, 1fr); }
+  .section-grid > h2 { margin: 0; }
+}
+
+/* ---------- Home: opening ---------- */
+
+.hero { padding: 3.25rem 0 3rem; border-top: 0; }
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.3rem, 5.2vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+.lede { max-width: 34ch; margin: 0 0 1rem; font-size: 1.3rem; line-height: 1.5; }
+
+.sublede { max-width: 50ch; margin: 0 0 1rem; font-size: 1.125rem; line-height: 1.55; }
+
+.affiliation { color: var(--muted); }
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; font-family: var(--sans); }
+
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.1rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover { border-color: var(--lithium); color: var(--lithium); }
+.button.primary { background: var(--ink); color: var(--paper); }
+.button.primary:hover { border-color: var(--lithium); background: var(--lithium); color: #ffffff; }
+
+/* ---------- The three figures under the opening ---------- */
+
+.data-band { display: grid; gap: 2rem 1.75rem; margin-top: 2.75rem; }
+
+@media (min-width: 40rem) {
+  .data-band { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 64rem) {
+  .data-band { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.plot { max-width: 26rem; margin: 0; }
+.plot svg { display: block; width: 100%; height: auto; overflow: visible; }
+.plot figcaption,
+.band-note { color: var(--muted); font-family: var(--sans); font-size: 0.85rem; line-height: 1.45; }
+.plot figcaption { margin-top: 0.5rem; }
+.band-note { margin: 1.5rem 0 0; }
+
+.plot-grid-minor { fill: none; stroke: var(--grid); stroke-width: 1; }
+.plot-grid-major { fill: none; stroke: var(--grid-major); stroke-width: 1; }
+.plot-axis { fill: none; stroke: var(--muted); stroke-width: 1.25; }
+.plot-tick { fill: var(--muted); font-family: var(--sans); font-size: 12.5px; }
+.plot-title { fill: var(--muted); font-family: var(--serif); font-size: 13.5px; }
+.plot-freq,
+.plot-note { fill: var(--muted); paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
+.plot-freq { font-family: var(--sans); font-size: 12.5px; }
+.plot-note { font-family: var(--serif); font-size: 13.5px; font-style: italic; }
+.plot-curve { fill: none; stroke: var(--lithium); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.plot-curve.is-current,
+.plot-curve.is-temp { stroke: var(--ink); stroke-width: 1.2; }
+.plot-curve.is-dense { stroke-width: 1.3; }
+.plot-points circle { fill: var(--paper); stroke: var(--lithium); stroke-width: 1.5; }
+
+/* The one moment of motion: the curves draw themselves once, one figure after another. */
+@media (prefers-reduced-motion: no-preference) {
+  .plot-curve { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s ease-out 0.2s forwards; }
+  .plot-points,
+  .plot-labels { opacity: 0; animation: appear 0.5s ease-out 1.7s forwards; }
+  .plot:nth-child(2) .plot-curve { animation-delay: 0.6s; }
+  .plot:nth-child(2) .plot-labels { animation-delay: 2.1s; }
+  .plot:nth-child(3) .plot-curve { animation-delay: 1s; }
+}
+
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes appear { to { opacity: 1; } }
+
+/* ---------- Home: lists ---------- */
+
+.research-list,
+.project-list,
+.pubs,
+.timeline,
+.contact-list { max-width: var(--measure); margin: 0; padding: 0; list-style: none; }
+
+.intro { max-width: var(--measure); margin: 0 0 1.4rem; font-size: 1.2rem; line-height: 1.5; }
+.research-list li { margin-bottom: 1.1rem; }
+.research-list strong { font-weight: 600; }
+
+.project-list > li { padding: 1.4rem 0; border-top: 1px solid var(--rule); }
+.project-list > li:first-child { padding-top: 0; border-top: 0; }
+.project-list p { margin-bottom: 0.5rem; }
+.project-list p:last-child { margin-bottom: 0; }
+
+/* On wide screens the projects sit in two columns. */
+@media (min-width: 56rem) {
+  .project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2.5rem; max-width: none; }
+  .project-list > li:nth-child(2) { padding-top: 0; border-top: 0; }
+}
+
+.status,
+.tools { margin: 0 0 0.4rem; color: var(--muted); font-family: var(--sans); font-size: 0.88rem; }
+
+.pubs li { margin-bottom: 1rem; }
+.venue { font-style: italic; }
+
+.timeline li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--rule); }
+.timeline li:last-child { border-bottom: 0; }
+.timeline p { margin: 0; }
+.years { padding-top: 0.15rem; color: var(--muted); font-family: var(--sans); font-size: 0.9rem; }
+.where { display: block; color: var(--muted); }
+.role { font-weight: 600; }
+
+@media (max-width: 30rem) {
+  .timeline li { grid-template-columns: 1fr; gap: 0; }
+}
+
+.contact-list li { margin-bottom: 0.45rem; font-family: var(--sans); }
+
+/* ---------- Skills ---------- */
+
+.skills { display: grid; gap: 0 1.5rem; max-width: var(--measure); margin: 0; }
+.skills dt { padding-top: 0.15rem; font-family: var(--sans); font-size: 0.95rem; font-weight: 700; }
+.skills dd { margin: 0 0 0.9rem; }
+
+@media (min-width: 40rem) {
+  .skills { grid-template-columns: 10.5rem minmax(0, 1fr); }
+}
+
+.talks { margin: 1.1rem 0 1rem; color: var(--muted); font-family: var(--sans); font-size: 0.95rem; }
+
+/* ---------- Inner pages ---------- */
+
+.page-intro { padding: 3.25rem 0 2.75rem; border-top: 0; }
+
+.page-intro h1 { margin: 0 0 1rem; font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.1; }
+
+.signup {
+  max-width: 36rem;
+  margin: 2rem 0 0;
+  padding: 1.25rem 1.25rem 1rem;
+  border-left: 3px solid var(--lithium);
+  border-radius: 0 6px 6px 0;
+  background: var(--soft);
+  font-family: var(--sans);
+}
+
+.signup h2 { margin: 0 0 0.5rem; font-family: var(--serif); font-size: 1.3rem; }
+.signup p { font-size: 1rem; }
+.placeholder { color: var(--muted); font-style: italic; }
+
+.feature-list { max-width: var(--measure); margin: 0; padding-left: 1.2rem; }
+.feature-list li { margin-bottom: 0.6rem; }
+
+.privacy { font-size: 1.25rem; line-height: 1.5; }
+
+/* ---------- Not found page ---------- */
+
+.not-found { padding: 5rem 0; border-top: 0; }
+.not-found h1 { margin: 0 0 1rem; font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.1; }
+
+/* ---------- Footer ---------- */
+
+.site-footer { padding: 1.5rem 0 2.5rem; border-top: 1px solid var(--rule); color: var(--muted); font-family: var(--sans); font-size: 0.9rem; }
+.site-footer p { margin: 0; }

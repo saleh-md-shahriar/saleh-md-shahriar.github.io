@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saleh Mohammed Shahriar | Machine learning for battery diagnosis</title>
+  <meta name="description" content="PhD researcher at Simon Fraser University building physics-guided machine learning for battery diagnosis: state of health, state of charge and forecasting from impedance, pulse and drive-cycle data.">
+  <link rel="canonical" href="https://salehshahriar.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Saleh Mohammed Shahriar">
+  <meta property="og:description" content="Machine learning for battery diagnosis. PhD researcher at Simon Fraser University.">
+  <meta property="og:url" content="https://salehshahriar.com/">
+  <meta property="og:image" content="https://salehshahriar.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Saleh Mohammed Shahriar, machine learning for battery diagnosis, with an impedance spectrum">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/stix-two-text@5.3.1/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/stix-two-text@5.3.1/400-italic.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/stix-two-text@5.3.1/600.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5.3.1/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5.3.1/700.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Saleh Mohammed Shahriar",
+    "url": "https://salehshahriar.com/",
+    "email": "mailto:saleh@salehshahriar.com",
+    "jobTitle": "PhD researcher",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Simon Fraser University" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Victoria" },
+      { "@type": "CollegeOrUniversity", "name": "Rajshahi University of Engineering and Technology" }
+    ],
+    "knowsAbout": ["Battery diagnosis", "Machine learning", "Electrochemical impedance spectroscopy", "Time-series forecasting"],
+    "sameAs": [
+      "https://www.linkedin.com/in/saleh16/",
+      "https://github.com/saleh-md-shahriar",
+      "https://scholar.google.ca/citations?user=Y1ADMQIAAAAJ"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="./">Saleh Mohammed Shahriar</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="wrap">
+        <div>
+          <h1 id="intro-title">Saleh Mohammed Shahriar</h1>
+          <p class="lede">I build models for battery diagnosis.</p>
+          <p class="sublede">Physics-guided machine learning for time-series and sensor data, with a focus on data-efficient models that generalize to new conditions.</p>
+          <p class="affiliation">PhD researcher in Sustainable Energy Engineering, Simon Fraser University, British Columbia</p>
+          <div class="actions">
+            <a class="button primary" href="mailto:saleh@salehshahriar.com">Email me</a>
+            <!-- EDIT: upload your CV to the repository, named cv.pdf, and this button works. No CV yet? Delete the next line. -->
+            <a class="button" href="cv.pdf">Download my CV</a>
+            <a class="button" href="https://www.linkedin.com/in/saleh16/">LinkedIn</a>
+          </div>
+        </div>
+        <div class="data-band">
+          <figure class="plot">
+            <svg viewBox="0 0 340 252" role="img" aria-labelledby="eis-title eis-desc">
+              <title id="eis-title">Impedance spectrum of a lithium-ion cell</title>
+              <desc id="eis-desc">A Nyquist plot of negative imaginary against real impedance, in milliohms. Starting at 10 kHz near 24 milliohms, the curve rises in an arc to about 38 milliohms, then turns into a straight tail at 45 degrees that ends near 54 milliohms at 0.01 Hz.</desc>
+              <path class="plot-grid-minor" d="M42.7 22V212M51.4 22V212M68.8 22V212M77.5 22V212M86.2 22V212M94.9 22V212M112.4 22V212M121.1 22V212M129.8 22V212M138.5 22V212M155.9 22V212M164.6 22V212M173.3 22V212M182 22V212M199.4 22V212M208.1 22V212M216.8 22V212M225.5 22V212M242.9 22V212M251.6 22V212M260.4 22V212M269.1 22V212M286.5 22V212M295.2 22V212M303.9 22V212M312.6 22V212M330 22V212M34 194.6H330M34 185.9H330M34 177.2H330M34 168.5H330M34 151.1H330M34 142.4H330M34 133.6H330M34 124.9H330M34 107.5H330M34 98.8H330M34 90.1H330M34 81.4H330M34 64H330M34 55.3H330M34 46.6H330M34 37.9H330"/>
+              <path class="plot-grid-major" d="M60.1 22V212M103.6 22V212M147.2 22V212M190.7 22V212M234.2 22V212M277.8 22V212M321.3 22V212M34 203.3H330M34 159.8H330M34 116.2H330M34 72.7H330M34 29.2H330"/>
+              <path class="plot-axis" d="M34 22V212M34 212H330M34 203.3h-5M34 159.8h-5M34 116.2h-5M34 72.7h-5M34 29.2h-5M60.1 212v5M103.6 212v5M147.2 212v5M190.7 212v5M234.2 212v5M277.8 212v5M321.3 212v5"/>
+              <g class="plot-tick" text-anchor="end">
+                <text x="26" y="203.3" dy="0.35em">0</text>
+                <text x="26" y="159.8" dy="0.35em">5</text>
+                <text x="26" y="116.2" dy="0.35em">10</text>
+                <text x="26" y="72.7" dy="0.35em">15</text>
+                <text x="26" y="29.2" dy="0.35em">20</text>
+              </g>
+              <g class="plot-tick" text-anchor="middle">
+                <text x="60.1" y="231">25</text>
+                <text x="103.6" y="231">30</text>
+                <text x="147.2" y="231">35</text>
+                <text x="190.7" y="231">40</text>
+                <text x="234.2" y="231">45</text>
+                <text x="277.8" y="231">50</text>
+                <text x="321.3" y="231">55</text>
+              </g>
+              <text class="plot-title" x="182" y="247" text-anchor="middle"><tspan font-style="italic">Z</tspan>′ (mΩ)</text>
+              <path class="plot-curve" pathLength="1" d="M51.7 202.7 L51.7 202.6 L51.7 202.5 L51.8 202.4 L51.8 202.3 L51.8 202.2 L51.9 202.1 L51.9 202 L51.9 201.9 L52 201.8 L52 201.7 L52 201.6 L52.1 201.5 L52.1 201.4 L52.1 201.3 L52.2 201.2 L52.2 201.1 L52.2 201 L52.3 200.9 L52.3 200.8 L52.3 200.7 L52.4 200.6 L52.4 200.5 L52.4 200.4 L52.5 200.3 L52.5 200.2 L52.6 200.1 L52.6 199.9 L52.6 199.8 L52.7 199.7 L52.7 199.5 L52.8 199.4 L52.8 199.2 L52.9 199.1 L52.9 198.9 L53 198.8 L53.1 198.6 L53.1 198.4 L53.2 198.3 L53.3 198.1 L53.3 197.9 L53.4 197.7 L53.5 197.5 L53.6 197.2 L53.7 197 L53.7 196.8 L53.8 196.5 L53.9 196.3 L54 196 L54.2 195.7 L54.3 195.5 L54.4 195.2 L54.5 194.9 L54.6 194.6 L54.8 194.2 L54.9 193.9 L55.1 193.6 L55.2 193.2 L55.4 192.8 L55.6 192.4 L55.7 192.1 L55.9 191.6 L56.1 191.2 L56.4 190.8 L56.6 190.3 L56.8 189.9 L57.1 189.4 L57.3 188.9 L57.6 188.4 L57.9 187.8 L58.2 187.3 L58.5 186.7 L58.8 186.1 L59.2 185.5 L59.5 184.9 L59.9 184.3 L60.3 183.7 L60.8 183 L61.2 182.3 L61.7 181.6 L62.2 180.9 L62.7 180.1 L63.3 179.4 L63.9 178.6 L64.5 177.8 L65.1 177 L65.8 176.2 L66.5 175.4 L67.3 174.5 L68 173.7 L68.9 172.8 L69.7 171.9 L70.6 171 L71.6 170.1 L72.6 169.2 L73.6 168.3 L74.7 167.4 L75.8 166.5 L77 165.6 L78.2 164.7 L79.5 163.8 L80.8 162.9 L82.1 162.1 L83.6 161.2 L85 160.4 L86.6 159.5 L88.1 158.8 L89.7 158 L91.4 157.3 L93.1 156.6 L94.8 155.9 L96.6 155.3 L98.4 154.7 L100.3 154.2 L102.2 153.7 L104.1 153.2 L106.1 152.9 L108 152.5 L110 152.2 L112 152 L114 151.9 L116 151.8 L118 151.7 L120 151.7 L122 151.8 L124 151.9 L126 152.1 L128 152.3 L129.9 152.6 L131.8 152.9 L133.7 153.3 L135.6 153.8 L137.4 154.2 L139.2 154.7 L140.9 155.3 L142.6 155.8 L144.3 156.4 L145.9 157.1 L147.5 157.7 L149 158.4 L150.5 159.1 L151.9 159.8 L153.3 160.5 L154.6 161.2 L155.9 161.9 L157.2 162.6 L158.4 163.3 L159.6 164.1 L160.7 164.8 L161.8 165.5 L162.8 166.2 L163.9 166.9 L164.8 167.5 L165.8 168.2 L166.7 168.9 L167.6 169.5 L168.4 170.1 L169.2 170.7 L170 171.3 L170.8 171.8 L171.5 172.4 L172.2 172.9 L172.9 173.4 L173.6 173.9 L174.3 174.3 L174.9 174.8 L175.5 175.2 L176.1 175.6 L176.7 175.9 L177.3 176.3 L177.9 176.6 L178.4 176.9 L179 177.2 L179.5 177.4 L180 177.7 L180.5 177.9 L181.1 178.1 L181.6 178.2 L182.1 178.4 L182.6 178.5 L183.1 178.6 L183.6 178.7 L184.1 178.8 L184.6 178.8 L185 178.8 L185.5 178.8 L186 178.8 L186.5 178.8 L187 178.7 L187.5 178.6 L188 178.5 L188.5 178.4 L189 178.3 L189.5 178.1 L190.1 178 L190.6 177.8 L191.1 177.6 L191.7 177.3 L192.2 177.1 L192.8 176.8 L193.3 176.5 L193.9 176.2 L194.5 175.9 L195 175.6 L195.6 175.2 L196.2 174.8 L196.8 174.4 L197.5 174 L198.1 173.6 L198.8 173.1 L199.4 172.6 L200.1 172.1 L200.8 171.6 L201.5 171.1 L202.2 170.5 L202.9 170 L203.6 169.4 L204.4 168.7 L205.2 168.1 L206 167.4 L206.8 166.8 L207.6 166.1 L208.4 165.3 L209.3 164.6 L210.1 163.8 L211 163 L212 162.2 L212.9 161.4 L213.8 160.5 L214.8 159.6 L215.8 158.7 L216.8 157.8 L217.9 156.8 L218.9 155.8 L220 154.8 L221.1 153.8 L222.3 152.7 L223.4 151.6 L224.6 150.5 L225.8 149.3 L227.1 148.1 L228.3 146.9 L229.6 145.7 L231 144.4 L232.3 143.1 L233.7 141.7 L235.1 140.4 L236.6 138.9 L238.1 137.5 L239.6 136 L241.2 134.5 L242.7 132.9 L244.4 131.3 L246 129.7 L247.7 128 L249.5 126.3 L251.3 124.6 L253.1 122.8 L255 120.9 L256.9 119.1 L258.8 117.1 L260.8 115.1 L262.9 113.1 L265 111.1 L267.1 108.9 L269.3 106.8 L271.5 104.5 L273.8 102.3 L276.2 99.9 L278.6 97.5 L281.1 95.1 L283.6 92.6 L286.1 90.1 L288.8 87.4 L291.5 84.8 L294.2 82 L297 79.2 L299.9 76.3 L302.9 73.4 L305.9 70.4 L309 67.3 L312.2 64.1"/>
+              <g class="plot-points"><circle cx="51.7" cy="202.7" r="3"/><circle cx="55.9" cy="191.6" r="3"/><circle cx="62.7" cy="180.1" r="3"/><circle cx="69.7" cy="171.9" r="3"/><circle cx="80.8" cy="162.9" r="3"/><circle cx="96.6" cy="155.3" r="3"/><circle cx="116" cy="151.8" r="3"/><circle cx="135.6" cy="153.8" r="3"/><circle cx="151.9" cy="159.8" r="3"/><circle cx="163.9" cy="166.9" r="3"/><circle cx="172.2" cy="172.9" r="3"/><circle cx="183.6" cy="178.7" r="3"/><circle cx="193.9" cy="176.2" r="3"/><circle cx="207.6" cy="166.1" r="3"/><circle cx="216.8" cy="157.8" r="3"/><circle cx="228.3" cy="146.9" r="3"/><circle cx="242.7" cy="132.9" r="3"/><circle cx="260.8" cy="115.1" r="3"/><circle cx="283.6" cy="92.6" r="3"/><circle cx="312.2" cy="64.1" r="3"/></g>
+              <text class="plot-title" x="34" y="14">−<tspan font-style="italic">Z</tspan>″ (mΩ)</text>
+              <g class="plot-labels">
+                <text class="plot-freq" x="62.7" y="202.7" dy="0.35em">10 kHz</text>
+                <text class="plot-freq" x="304.2" y="58.1" text-anchor="end">0.01 Hz</text>
+                <text class="plot-note" x="118" y="140.7" text-anchor="middle">charge transfer</text>
+                <text class="plot-note" x="263.3" y="146.6">diffusion</text>
+              </g>
+            </svg>
+            <figcaption>Impedance spectrum of a lithium-ion cell.</figcaption>
+          </figure>
+          <figure class="plot">
+            <svg viewBox="0 0 340 252" role="img" aria-labelledby="pulse-title pulse-desc">
+              <title id="pulse-title">Pulse test on a lithium-ion cell</title>
+              <desc id="pulse-desc">Two stacked plots against time, from 0 to 60 seconds. The current steps from 0 to 6 amps between 20 and 30 seconds. The voltage starts at 3.70 volts, drops at once to about 3.55 volts when the pulse starts, sags to about 3.43 volts by its end, jumps back to about 3.58 volts, then slowly recovers to about 3.68 volts.</desc>
+              <path class="plot-grid-minor" d="M43.9 22V60M53.7 22V60M63.6 22V60M73.5 22V60M93.2 22V60M103.1 22V60M112.9 22V60M122.8 22V60M142.5 22V60M152.4 22V60M162.3 22V60M172.1 22V60M191.9 22V60M201.7 22V60M211.6 22V60M221.5 22V60M241.2 22V60M251.1 22V60M260.9 22V60M270.8 22V60M290.5 22V60M300.4 22V60M310.3 22V60M320.1 22V60M34 45.8H330M34 36.2H330M43.9 84V212M53.7 84V212M63.6 84V212M73.5 84V212M93.2 84V212M103.1 84V212M112.9 84V212M122.8 84V212M142.5 84V212M152.4 84V212M162.3 84V212M172.1 84V212M191.9 84V212M201.7 84V212M211.6 84V212M221.5 84V212M241.2 84V212M251.1 84V212M260.9 84V212M270.8 84V212M290.5 84V212M300.4 84V212M310.3 84V212M320.1 84V212M34 204H330M34 196H330M34 188H330M34 180H330M34 164H330M34 156H330M34 148H330M34 140H330M34 124H330M34 116H330M34 108H330M34 100H330M34 84H330"/>
+              <path class="plot-grid-major" d="M83.3 22V60M132.7 22V60M182 22V60M231.3 22V60M280.7 22V60M330 22V60M34 55.2H330M34 26.8H330M83.3 84V212M132.7 84V212M182 84V212M231.3 84V212M280.7 84V212M330 84V212M34 172H330M34 132H330M34 92H330"/>
+              <path class="plot-axis" d="M34 22V60M34 84V212M34 212H330M34 55.2h-5M34 26.8h-5M34 212h-5M34 172h-5M34 132h-5M34 92h-5M34 212v5M83.3 212v5M132.7 212v5M182 212v5M231.3 212v5M280.7 212v5M330 212v5"/>
+              <g class="plot-tick" text-anchor="end">
+                <text x="26" y="55.2" dy="0.35em">0</text>
+                <text x="26" y="26.8" dy="0.35em">6</text>
+                <text x="26" y="212" dy="0.35em">3.4</text>
+                <text x="26" y="172" dy="0.35em">3.5</text>
+                <text x="26" y="132" dy="0.35em">3.6</text>
+                <text x="26" y="92" dy="0.35em">3.7</text>
+              </g>
+              <g class="plot-tick" text-anchor="middle">
+                <text x="34" y="231">0</text>
+                <text x="83.3" y="231">10</text>
+                <text x="132.7" y="231">20</text>
+                <text x="182" y="231">30</text>
+                <text x="231.3" y="231">40</text>
+                <text x="280.7" y="231">50</text>
+                <text x="330" y="231">60</text>
+              </g>
+              <text class="plot-title" x="182" y="247" text-anchor="middle">Time (s)</text>
+              <path class="plot-curve is-current" pathLength="1" d="M34 55.2 L132.7 55.2 L132.7 26.8 L182 26.8 L182 55.2 L330 55.2"/>
+              <path class="plot-curve" pathLength="1" d="M34 92 L36.5 92 L38.9 92 L41.4 92 L43.9 92 L46.3 92 L48.8 92 L51.3 92 L53.7 92 L56.2 92 L58.7 92 L61.1 92 L63.6 92 L66.1 92 L68.5 92 L71 92 L73.5 92 L75.9 92 L78.4 92 L80.9 92 L83.3 92 L85.8 92 L88.3 92 L90.7 92 L93.2 92 L95.7 92 L98.1 92 L100.6 92 L103.1 92 L105.5 92 L108 92 L110.5 92 L112.9 92 L115.4 92 L117.9 92 L120.3 92 L122.8 92 L125.3 92 L127.7 92 L130.2 92 L132.4 92 L132.7 153 L135.1 161.5 L137.6 168.2 L140.1 173.6 L142.5 177.9 L145 181.4 L147.5 184.2 L149.9 186.5 L152.4 188.4 L154.9 190.1 L157.3 191.5 L159.8 192.7 L162.3 193.7 L164.7 194.7 L167.2 195.5 L169.7 196.3 L172.1 197 L174.6 197.7 L177.1 198.4 L179.5 199 L181.8 199.5 L182 138.6 L184.5 130.7 L186.9 124.5 L189.4 119.6 L191.9 115.9 L194.3 112.9 L196.8 110.6 L199.3 108.8 L201.7 107.3 L204.2 106.2 L206.7 105.2 L209.1 104.5 L211.6 103.9 L214.1 103.4 L216.5 103 L219 102.7 L221.5 102.4 L223.9 102.2 L226.4 101.9 L228.9 101.8 L231.3 101.6 L233.8 101.4 L236.3 101.3 L238.7 101.2 L241.2 101 L243.7 100.9 L246.1 100.8 L248.6 100.7 L251.1 100.6 L253.5 100.5 L256 100.4 L258.5 100.3 L260.9 100.2 L263.4 100.1 L265.9 100.1 L268.3 100 L270.8 99.9 L273.3 99.8 L275.7 99.7 L278.2 99.6 L280.7 99.5 L283.1 99.5 L285.6 99.4 L288.1 99.3 L290.5 99.2 L293 99.2 L295.5 99.1 L297.9 99 L300.4 98.9 L302.9 98.9 L305.3 98.8 L307.8 98.7 L310.3 98.6 L312.7 98.6 L315.2 98.5 L317.7 98.4 L320.1 98.4 L322.6 98.3 L325.1 98.2 L327.5 98.2 L330 98.1"/>
+              <text class="plot-title" x="34" y="76">Voltage (V)</text>
+              <text class="plot-title" x="34" y="14">Current (A)</text>
+              <g class="plot-labels">
+                <text class="plot-note" x="125.7" y="126" text-anchor="end">ohmic drop</text>
+                <text class="plot-note" x="231.3" y="134">relaxation</text>
+              </g>
+            </svg>
+            <figcaption>Pulse test: a 10-second discharge pulse and the cell's voltage response.</figcaption>
+          </figure>
+          <figure class="plot">
+            <svg viewBox="0 0 340 252" role="img" aria-labelledby="drive-title drive-desc">
+              <title id="drive-title">Drive cycle on a lithium-ion cell</title>
+              <desc id="drive-desc">Three stacked plots against time, over 20 minutes. The current swings between about -5 and 9 amps through stops, accelerations and braking. The voltage moves opposite to the current, between about 3.65 and 4.22 volts, and drifts down as the cell discharges. The temperature rises slowly from 25 to about 28.1 degrees Celsius.</desc>
+              <path class="plot-grid-minor" d="M48.8 22V69.3M63.6 22V69.3M78.4 22V69.3M93.2 22V69.3M122.8 22V69.3M137.6 22V69.3M152.4 22V69.3M167.2 22V69.3M196.8 22V69.3M211.6 22V69.3M226.4 22V69.3M241.2 22V69.3M270.8 22V69.3M285.6 22V69.3M300.4 22V69.3M315.2 22V69.3M34 57.5H330M34 44.4H330M34 31.2H330M48.8 93.3V140.7M63.6 93.3V140.7M78.4 93.3V140.7M93.2 93.3V140.7M122.8 93.3V140.7M137.6 93.3V140.7M152.4 93.3V140.7M167.2 93.3V140.7M196.8 93.3V140.7M211.6 93.3V140.7M226.4 93.3V140.7M241.2 93.3V140.7M270.8 93.3V140.7M285.6 93.3V140.7M300.4 93.3V140.7M315.2 93.3V140.7M34 131.2H330M34 118.6H330M34 106H330M34 93.3H330M48.8 164.7V212M63.6 164.7V212M78.4 164.7V212M93.2 164.7V212M122.8 164.7V212M137.6 164.7V212M152.4 164.7V212M167.2 164.7V212M196.8 164.7V212M211.6 164.7V212M226.4 164.7V212M241.2 164.7V212M270.8 164.7V212M285.6 164.7V212M300.4 164.7V212M315.2 164.7V212M34 206.1H330M34 182.4H330"/>
+              <path class="plot-grid-major" d="M108 22V69.3M182 22V69.3M256 22V69.3M330 22V69.3M34 64.1H330M34 50.9H330M34 37.8H330M34 24.6H330M108 93.3V140.7M182 93.3V140.7M256 93.3V140.7M330 93.3V140.7M34 137.5H330M34 124.9H330M34 112.3H330M34 99.6H330M108 164.7V212M182 164.7V212M256 164.7V212M330 164.7V212M34 194.2H330M34 170.6H330"/>
+              <path class="plot-axis" d="M34 22V69.3M34 93.3V140.7M34 164.7V212M34 212H330M34 50.9h-5M34 24.6h-5M34 124.9h-5M34 99.6h-5M34 194.2h-5M34 170.6h-5M34 212v5M108 212v5M182 212v5M256 212v5M330 212v5"/>
+              <g class="plot-tick" text-anchor="end">
+                <text x="26" y="50.9" dy="0.35em">0</text>
+                <text x="26" y="24.6" dy="0.35em">10</text>
+                <text x="26" y="124.9" dy="0.35em">3.8</text>
+                <text x="26" y="99.6" dy="0.35em">4.2</text>
+                <text x="26" y="194.2" dy="0.35em">26</text>
+                <text x="26" y="170.6" dy="0.35em">28</text>
+              </g>
+              <g class="plot-tick" text-anchor="middle">
+                <text x="34" y="231">0</text>
+                <text x="108" y="231">5</text>
+                <text x="182" y="231">10</text>
+                <text x="256" y="231">15</text>
+                <text x="330" y="231">20</text>
+              </g>
+              <text class="plot-title" x="182" y="247" text-anchor="middle">Time (min)</text>
+              <path class="plot-curve is-current" pathLength="1" d="M34 50.9 L34.5 50.9 L35 50.9 L35.5 50.9 L36 50.3 L36.5 47.1 L37 43.2 L37.5 39.2 L37.9 35.1 L38.4 33.5 L38.9 44 L39.4 46.4 L39.9 47.4 L40.4 46.5 L40.9 46.9 L41.4 48.4 L41.9 48.1 L42.4 49.9 L42.9 50.7 L43.4 50 L43.9 50.9 L44.4 49.8 L44.9 50.1 L45.3 48.8 L45.8 54 L46.3 54.6 L46.8 53.4 L47.3 49.5 L47.8 47.7 L48.3 49.2 L48.8 47.7 L49.3 50.4 L49.8 50.9 L50.3 49.6 L50.8 49.9 L51.3 50.3 L51.8 51.1 L52.3 51.1 L52.7 50.2 L53.2 49.8 L53.7 48.2 L54.2 48.5 L54.7 48 L55.2 47.5 L55.7 48 L56.2 48.2 L56.7 48.9 L57.2 49.3 L57.7 50.6 L58.2 50.5 L58.7 51 L59.2 50.2 L59.7 50.8 L60.1 50.6 L60.6 51.5 L61.1 55.4 L61.6 54.7 L62.1 53.3 L62.6 51.9 L63.1 51 L63.6 50.9 L64.1 50.9 L64.6 50.9 L65.1 50.9 L65.6 50.9 L66.1 50.9 L66.6 50.9 L67.1 50.9 L67.5 50.9 L68 49.1 L68.5 45.5 L69 41.8 L69.5 38 L70 34.2 L70.5 30.2 L71 29.2 L71.5 42.8 L72 46.4 L72.5 45.8 L73 45.3 L73.5 46.6 L74 49 L74.5 46.3 L74.9 49 L75.4 46.2 L75.9 50.7 L76.4 50.6 L76.9 46.5 L77.4 50.9 L77.9 48.3 L78.4 47.9 L78.9 45.9 L79.4 46.9 L79.9 47.8 L80.4 45.9 L80.9 42.6 L81.4 43.9 L81.9 44.9 L82.3 48.2 L82.8 48.4 L83.3 47.8 L83.8 47 L84.3 49.8 L84.8 49 L85.3 47 L85.8 51.1 L86.3 52.2 L86.8 50.6 L87.3 44.1 L87.8 45.7 L88.3 48 L88.8 48.2 L89.3 47.4 L89.7 47.9 L90.2 49.6 L90.7 51.3 L91.2 51 L91.7 49.4 L92.2 49.7 L92.7 48.7 L93.2 47.9 L93.7 45.9 L94.2 46.5 L94.7 45.1 L95.2 44.9 L95.7 47.9 L96.2 45.6 L96.7 47 L97.1 48.5 L97.6 47.9 L98.1 50.2 L98.6 52.8 L99.1 61.3 L99.6 61.2 L100.1 58.6 L100.6 56 L101.1 53.2 L101.6 51.2 L102.1 50.9 L102.6 50.9 L103.1 50.9 L103.6 50.9 L104.1 50.6 L104.5 49 L105 47.1 L105.5 45.2 L106 43.8 L106.5 46.7 L107 49.5 L107.5 47.2 L108 49.6 L108.5 49.7 L109 50.4 L109.5 50.2 L110 50.4 L110.5 50.9 L111 48.9 L111.5 50.3 L111.9 51.7 L112.4 50.5 L112.9 49.9 L113.4 50.3 L113.9 50.6 L114.4 49 L114.9 48.1 L115.4 49 L115.9 48.6 L116.4 49 L116.9 48.4 L117.4 48.8 L117.9 49.5 L118.4 49.6 L118.9 55 L119.3 55.6 L119.8 53.6 L120.3 52 L120.8 51 L121.3 50.9 L121.8 50.9 L122.3 50.9 L122.8 50.9 L123.3 50.9 L123.8 50.9 L124.3 50.9 L124.8 50.9 L125.3 49.3 L125.8 46.1 L126.3 42.8 L126.7 39.4 L127.2 36 L127.7 34.5 L128.2 43.7 L128.7 47 L129.2 47.9 L129.7 45 L130.2 47.1 L130.7 48.5 L131.2 48.2 L131.7 49.5 L132.2 50.9 L132.7 48.6 L133.2 50.5 L133.7 50.5 L134.1 50.2 L134.6 49.6 L135.1 49.2 L135.6 49 L136.1 47.4 L136.6 44.8 L137.1 46.7 L137.6 47.9 L138.1 48.4 L138.6 45.5 L139.1 46 L139.6 46.6 L140.1 48.2 L140.6 49.7 L141.1 48.3 L141.5 50.6 L142 47.5 L142.5 52.4 L143 49.3 L143.5 48.4 L144 48.7 L144.5 50.5 L145 48.1 L145.5 47.8 L146 47.4 L146.5 47.9 L147 47.4 L147.5 39.9 L148 31.3 L148.5 40.7 L148.9 45.9 L149.4 48 L149.9 42.3 L150.4 44.1 L150.9 51.7 L151.4 47.9 L151.9 47.7 L152.4 51.4 L152.9 49.9 L153.4 48.3 L153.9 48.7 L154.4 47.6 L154.9 47.1 L155.4 46 L155.9 43.5 L156.3 45.9 L156.8 46.1 L157.3 56.6 L157.8 64.8 L158.3 61.4 L158.8 58.8 L159.3 56.1 L159.8 53.3 L160.3 51.2 L160.8 50.9 L161.3 50.9 L161.8 50.9 L162.3 50.9 L162.8 50.9 L163.3 50.9 L163.7 50.9 L164.2 50.9 L164.7 48.8 L165.2 44.6 L165.7 40.3 L166.2 35.9 L166.7 31.4 L167.2 34.2 L167.7 46.8 L168.2 45.8 L168.7 46.4 L169.2 45.5 L169.7 48.2 L170.2 48.8 L170.7 49.2 L171.1 49.8 L171.6 48.9 L172.1 49.7 L172.6 48.4 L173.1 51 L173.6 51 L174.1 48.2 L174.6 49.6 L175.1 47.9 L175.6 48 L176.1 46.1 L176.6 46.3 L177.1 44.6 L177.6 47.3 L178.1 47.1 L178.5 51.4 L179 61.6 L179.5 60.2 L180 58 L180.5 55.6 L181 53.3 L181.5 51.3 L182 50.9 L182.5 50.9 L183 50.9 L183.5 50.9 L184 50.9 L184.5 50.9 L185 50.5 L185.5 48.5 L185.9 46.1 L186.4 43.6 L186.9 41.1 L187.4 38.5 L187.9 35.9 L188.4 33.3 L188.9 40.2 L189.4 47 L189.9 42.7 L190.4 47.9 L190.9 47.4 L191.4 46.8 L191.9 46.4 L192.4 50.4 L192.9 50.7 L193.3 48.2 L193.8 48.2 L194.3 52.7 L194.8 47.6 L195.3 49.9 L195.8 57.3 L196.3 57 L196.8 51 L197.3 47.7 L197.8 48.9 L198.3 48 L198.8 48.3 L199.3 50.3 L199.8 50.7 L200.3 50.2 L200.7 50.6 L201.2 51 L201.7 50.2 L202.2 49.8 L202.7 50.2 L203.2 48.2 L203.7 49.6 L204.2 48.8 L204.7 49.1 L205.2 57 L205.7 56.6 L206.2 54.4 L206.7 52.2 L207.2 51 L207.7 50.9 L208.1 50.9 L208.6 50.9 L209.1 50.9 L209.6 50.9 L210.1 50.9 L210.6 50.9 L211.1 50.9 L211.6 50.9 L212.1 50 L212.6 45.3 L213.1 39.6 L213.6 33.7 L214.1 27.7 L214.6 30.1 L215.1 44.4 L215.5 45.8 L216 46.4 L216.5 46.4 L217 48.2 L217.5 45.7 L218 46.5 L218.5 51.7 L219 49.9 L219.5 48.2 L220 49.6 L220.5 50.9 L221 49.2 L221.5 47 L222 48.8 L222.5 48.8 L222.9 46.8 L223.4 44 L223.9 45.3 L224.4 46.5 L224.9 45.5 L225.4 45.7 L225.9 48.1 L226.4 45.6 L226.9 47.7 L227.4 50.5 L227.9 58.1 L228.4 62.7 L228.9 60 L229.4 57.7 L229.9 55.4 L230.3 52.9 L230.8 51.2 L231.3 50.9 L231.8 50.9 L232.3 50.9 L232.8 50.9 L233.3 50.9 L233.8 50.9 L234.3 50.9 L234.8 50.6 L235.3 49 L235.8 47.2 L236.3 45.2 L236.8 43.3 L237.3 44.5 L237.7 47.4 L238.2 47.7 L238.7 49.5 L239.2 50 L239.7 48.9 L240.2 48.8 L240.7 50.3 L241.2 49.4 L241.7 51.6 L242.2 51.3 L242.7 50.9 L243.2 50.8 L243.7 48.3 L244.2 50.7 L244.7 49.8 L245.1 49.2 L245.6 49.6 L246.1 48.5 L246.6 47.7 L247.1 49 L247.6 48.2 L248.1 48.3 L248.6 48.4 L249.1 50 L249.6 50.4 L250.1 49.2 L250.6 51.1 L251.1 50.3 L251.6 50.5 L252.1 50.5 L252.5 50.9 L253 50.2 L253.5 50.7 L254 55.3 L254.5 55.4 L255 52.7 L255.5 51 L256 50.9 L256.5 50.9 L257 50.9 L257.5 50.9 L258 50.9 L258.5 50.9 L259 50.9 L259.5 50.9 L259.9 50.5 L260.4 48.4 L260.9 45.9 L261.4 43.3 L261.9 40.6 L262.4 37.9 L262.9 35.1 L263.4 32.3 L263.9 29.2 L264.4 29.5 L264.9 41.6 L265.4 42.6 L265.9 44.6 L266.4 47.2 L266.9 45.6 L267.3 40.9 L267.8 47.8 L268.3 52 L268.8 44.9 L269.3 47.4 L269.8 48.6 L270.3 47.7 L270.8 50.2 L271.3 46.8 L271.8 47.5 L272.3 46.5 L272.8 47 L273.3 45.7 L273.8 42.8 L274.3 43 L274.7 44.5 L275.2 42.5 L275.7 45.4 L276.2 47 L276.7 44.3 L277.2 45.6 L277.7 49.2 L278.2 47.4 L278.7 49.6 L279.2 47.1 L279.7 48.9 L280.2 49 L280.7 57 L281.2 53.1 L281.7 46.4 L282.1 44.3 L282.6 46.1 L283.1 46.1 L283.6 46.9 L284.1 50 L284.6 49.3 L285.1 48.7 L285.6 49.5 L286.1 51.4 L286.6 56 L287.1 58.6 L287.6 57.6 L288.1 56.6 L288.6 55.5 L289.1 54.4 L289.5 53.2 L290 52.1 L290.5 51.1 L291 50.9 L291.5 50.9 L292 50.9 L292.5 50.9 L293 50.9 L293.5 50.9 L294 49.4 L294.5 46.2 L295 43.1 L295.5 41.6 L296 47.4 L296.5 49.1 L296.9 48.1 L297.4 48.9 L297.9 48.8 L298.4 50 L298.9 49.1 L299.4 50.7 L299.9 50.2 L300.4 50.1 L300.9 51.4 L301.4 51.2 L301.9 50.2 L302.4 49.8 L302.9 50 L303.4 54.7 L303.9 55.2 L304.3 53.2 L304.8 51.4 L305.3 50.9 L305.8 50.9 L306.3 50.9 L306.8 50.9 L307.3 50.9 L307.8 50.9 L308.3 50 L308.8 48 L309.3 46 L309.8 44 L310.3 42 L310.8 39.9 L311.3 37.8 L311.7 35.5 L312.2 35.3 L312.7 45.6 L313.2 45.6 L313.7 45.9 L314.2 49.1 L314.7 47.6 L315.2 46.6 L315.7 48.4 L316.2 47.5 L316.7 49.2 L317.2 48 L317.7 52.3 L318.2 47.6 L318.7 49.8 L319.1 48.3 L319.6 50.1 L320.1 43.8 L320.6 46.8 L321.1 49.2 L321.6 47.1 L322.1 46 L322.6 43.9 L323.1 44.7 L323.6 47.7 L324.1 46 L324.6 50.2 L325.1 59.6 L325.6 63.1 L326.1 60.3 L326.5 57.4 L327 54.4 L327.5 51.7 L328 50.9 L328.5 50.9 L329 50.9 L329.5 50.9 L330 50.4"/>
+              <path class="plot-curve is-dense" pathLength="1" d="M34 106.7 L34.5 106.7 L35 106.7 L35.5 106.7 L36 107.3 L36.5 110 L37 113.8 L37.5 117.9 L37.9 122.1 L38.4 124.5 L38.9 116.4 L39.4 113.2 L39.9 112.2 L40.4 112.7 L40.9 112.5 L41.4 111 L41.9 111.2 L42.4 109.7 L42.9 108.8 L43.4 109.2 L43.9 108.4 L44.4 109.2 L44.9 109 L45.3 110.1 L45.8 105.9 L46.3 104.6 L46.8 105.3 L47.3 108.6 L47.8 110.6 L48.3 109.6 L48.8 110.8 L49.3 108.8 L49.8 108 L50.3 108.9 L50.8 108.8 L51.3 108.5 L51.8 107.7 L52.3 107.5 L52.7 108.3 L53.2 108.7 L53.7 110.1 L54.2 110 L54.7 110.5 L55.2 111 L55.7 110.8 L56.2 110.7 L56.7 110.1 L57.2 109.7 L57.7 108.4 L58.2 108.4 L58.7 107.9 L59.2 108.4 L59.7 108 L60.1 108 L60.6 107.4 L61.1 103.9 L61.6 103.9 L62.1 104.9 L62.6 106.2 L63.1 107.1 L63.6 107.3 L64.1 107.3 L64.6 107.3 L65.1 107.3 L65.6 107.3 L66.1 107.3 L66.6 107.3 L67.1 107.3 L67.5 107.3 L68 108.7 L68.5 112.1 L69 115.7 L69.5 119.6 L70 123.7 L70.5 128 L71 130 L71.5 119.3 L72 114.6 L72.5 114.7 L73 115 L73.5 114 L74 111.8 L74.5 113.8 L74.9 111.7 L75.4 113.7 L75.9 110.3 L76.4 109.7 L76.9 113.3 L77.4 109.9 L77.9 111.6 L78.4 112.1 L78.9 114 L79.4 113.4 L79.9 112.6 L80.4 113.9 L80.9 117 L81.4 116.4 L81.9 115.7 L82.3 112.8 L82.8 112.2 L83.3 112.6 L83.8 113.3 L84.3 111.2 L84.8 111.4 L85.3 113.1 L85.8 109.8 L86.3 108.4 L86.8 109.4 L87.3 115.1 L87.8 114.5 L88.3 112.6 L88.8 112.1 L89.3 112.8 L89.7 112.4 L90.2 110.9 L90.7 109.3 L91.2 109.2 L91.7 110.5 L92.2 110.4 L92.7 111.2 L93.2 112 L93.7 113.7 L94.2 113.6 L94.7 114.7 L95.2 115.3 L95.7 112.8 L96.2 114.6 L96.7 113.5 L97.1 112.1 L97.6 112.4 L98.1 110.6 L98.6 108.2 L99.1 100.5 L99.6 99.2 L100.1 100.8 L100.6 103.1 L101.1 105.5 L101.6 107.6 L102.1 108.1 L102.6 108.1 L103.1 108.2 L103.6 108.1 L104.1 108.4 L104.5 109.7 L105 111.6 L105.5 113.5 L106 115.2 L106.5 113.1 L107 110.4 L107.5 112.1 L108 110.3 L108.5 110 L109 109.3 L109.5 109.4 L110 109.3 L110.5 108.7 L111 110.3 L111.5 109.4 L111.9 108 L112.4 108.8 L112.9 109.4 L113.4 109.2 L113.9 108.9 L114.4 110.2 L114.9 111.1 L115.4 110.5 L115.9 110.8 L116.4 110.6 L116.9 111.1 L117.4 110.8 L117.9 110.1 L118.4 110.1 L118.9 105.5 L119.3 104.2 L119.8 105.6 L120.3 107 L120.8 108 L121.3 108.2 L121.8 108.3 L122.3 108.2 L122.8 108.2 L123.3 108.2 L123.8 108.2 L124.3 108.2 L124.8 108.2 L125.3 109.5 L125.8 112.5 L126.3 115.7 L126.7 119.2 L127.2 122.8 L127.7 125 L128.2 117.9 L128.7 114.2 L129.2 112.9 L129.7 115.1 L130.2 113.9 L130.7 112.5 L131.2 112.5 L131.7 111.4 L132.2 110 L132.7 111.7 L133.2 110.4 L133.7 110 L134.1 110.2 L134.6 110.7 L135.1 111.2 L135.6 111.4 L136.1 112.8 L136.6 115 L137.1 113.9 L137.6 112.7 L138.1 112.3 L138.6 114.7 L139.1 114.8 L139.6 114.1 L140.1 112.8 L140.6 111.2 L141.1 112.4 L141.5 110.4 L142 112.8 L142.5 109 L143 110.9 L143.5 112 L144 112 L144.5 110.3 L145 112.2 L145.5 112.7 L146 113 L146.5 112.8 L147 113.1 L147.5 119.4 L148 127.9 L148.5 121.5 L148.9 116.4 L149.4 114 L149.9 118.4 L150.4 117.8 L150.9 111.2 L151.4 113.4 L151.9 113.9 L152.4 110.7 L152.9 111.5 L153.4 112.8 L153.9 112.6 L154.4 113.5 L154.9 114.2 L155.4 115.1 L155.9 117.5 L156.3 115.9 L156.8 115.5 L157.3 106.8 L157.8 98.1 L158.3 99.7 L158.8 101.6 L159.3 104 L159.8 106.5 L160.3 108.6 L160.8 109.1 L161.3 109.1 L161.8 109.1 L162.3 109.1 L162.8 109.1 L163.3 109.1 L163.7 109.1 L164.2 109.1 L164.7 110.8 L165.2 114.6 L165.7 118.9 L166.2 123.4 L166.7 128.2 L167.2 127 L167.7 116.4 L168.2 115.9 L168.7 115.4 L169.2 116.1 L169.7 114 L170.2 113 L170.7 112.6 L171.1 112 L171.6 112.6 L172.1 111.9 L172.6 113 L173.1 110.8 L173.6 110.5 L174.1 112.8 L174.6 111.9 L175.1 113.1 L175.6 113.4 L176.1 114.9 L176.6 115.1 L177.1 116.7 L177.6 114.7 L178.1 114.5 L178.5 111 L179 101.6 L179.5 101.3 L180 102.8 L180.5 104.8 L181 106.9 L181.5 108.8 L182 109.4 L182.5 109.4 L183 109.5 L183.5 109.4 L184 109.4 L184.5 109.4 L185 109.7 L185.5 111.4 L185.9 113.8 L186.4 116.3 L186.9 118.9 L187.4 121.7 L187.9 124.5 L188.4 127.4 L188.9 122.6 L189.4 116 L189.9 118.9 L190.4 114.9 L190.9 114.7 L191.4 115.3 L191.9 115.8 L192.4 112.4 L192.9 111.6 L193.3 113.4 L193.8 113.8 L194.3 110 L194.8 113.6 L195.3 112.4 L195.8 105.6 L196.3 104.9 L196.8 109.5 L197.3 113 L197.8 112.5 L198.3 113.2 L198.8 113 L199.3 111.4 L199.8 110.8 L200.3 111.2 L200.7 110.8 L201.2 110.4 L201.7 110.9 L202.2 111.3 L202.7 111 L203.2 112.8 L203.7 111.7 L204.2 112.3 L204.7 112.2 L205.2 105.5 L205.7 104.7 L206.2 106.3 L206.7 108.2 L207.2 109.5 L207.7 109.7 L208.1 109.7 L208.6 109.7 L209.1 109.7 L209.6 109.7 L210.1 109.7 L210.6 109.7 L211.1 109.7 L211.6 109.7 L212.1 110.4 L212.6 114.5 L213.1 120 L213.6 125.9 L214.1 132.2 L214.6 131.8 L215.1 119.9 L215.5 117.2 L216 116.4 L216.5 116.2 L217 114.7 L217.5 116.4 L218 116.2 L218.5 111.6 L219 112.5 L219.5 114.1 L220 113 L220.5 111.7 L221 112.8 L221.5 114.9 L222 113.8 L222.5 113.5 L222.9 115.1 L223.4 117.7 L223.9 117.3 L224.4 116 L224.9 116.8 L225.4 116.9 L225.9 114.9 L226.4 116.7 L226.9 115.1 L227.4 112.6 L227.9 105.8 L228.4 100.7 L228.9 102 L229.4 103.7 L229.9 105.8 L230.3 108 L230.8 109.7 L231.3 110.2 L231.8 110.2 L232.3 110.2 L232.8 110.2 L233.3 110.2 L233.8 110.2 L234.3 110.2 L234.8 110.4 L235.3 111.8 L235.8 113.6 L236.3 115.5 L236.8 117.5 L237.3 117 L237.7 114.5 L238.2 114.1 L238.7 112.5 L239.2 111.9 L239.7 112.8 L240.2 112.9 L240.7 111.6 L241.2 112.3 L241.7 110.5 L242.2 110.4 L242.7 110.8 L243.2 110.7 L243.7 113 L244.2 111.2 L244.7 111.7 L245.1 112.3 L245.6 112 L246.1 112.9 L246.6 113.8 L247.1 112.8 L247.6 113.4 L248.1 113.3 L248.6 113.3 L249.1 112.1 L249.6 111.4 L250.1 112.4 L250.6 110.9 L251.1 111.3 L251.6 111.2 L252.1 111.1 L252.5 110.8 L253 111.3 L253.5 111.1 L254 107.1 L254.5 106.3 L255 108.4 L255.5 110 L256 110.2 L256.5 110.3 L257 110.3 L257.5 110.3 L258 110.3 L258.5 110.3 L259 110.3 L259.5 110.3 L259.9 110.6 L260.4 112.4 L260.9 114.8 L261.4 117.5 L261.9 120.2 L262.4 123.1 L262.9 126.1 L263.4 129.3 L263.9 132.7 L264.4 133.5 L264.9 123.7 L265.4 121.7 L265.9 119.7 L266.4 117.2 L266.9 118 L267.3 122.5 L267.8 117.2 L268.3 112.9 L268.8 118.1 L269.3 116.8 L269.8 115.4 L270.3 116.2 L270.8 114.1 L271.3 116.5 L271.8 116.2 L272.3 117.1 L272.8 116.8 L273.3 117.8 L273.8 120.4 L274.3 120.7 L274.7 119.7 L275.2 121.1 L275.7 119.2 L276.2 117.3 L276.7 119.5 L277.2 118.8 L277.7 115.5 L278.2 116.6 L278.7 114.8 L279.2 116.7 L279.7 115.4 L280.2 115.1 L280.7 108.2 L281.2 110.3 L281.7 116.2 L282.1 118.6 L282.6 117.7 L283.1 117.6 L283.6 117 L284.1 114.3 L284.6 114.2 L285.1 114.9 L285.6 114.1 L286.1 112.5 L286.6 108.3 L287.1 105.3 L287.6 105.5 L288.1 106.2 L288.6 107 L289.1 107.9 L289.5 108.9 L290 110 L290.5 110.9 L291 111.2 L291.5 111.2 L292 111.2 L292.5 111.2 L293 111.2 L293.5 111.2 L294 112.4 L294.5 115.3 L295 118.4 L295.5 120.4 L296 116 L296.5 113.9 L296.9 114.5 L297.4 113.8 L297.9 113.9 L298.4 112.9 L298.9 113.6 L299.4 112.3 L299.9 112.4 L300.4 112.6 L300.9 111.5 L301.4 111.5 L301.9 112.3 L302.4 112.7 L302.9 112.6 L303.4 108.6 L303.9 107.5 L304.3 109 L304.8 110.6 L305.3 111.2 L305.8 111.3 L306.3 111.3 L306.8 111.3 L307.3 111.2 L307.8 111.2 L308.3 112 L308.8 113.8 L309.3 115.8 L309.8 117.8 L310.3 120 L310.8 122.2 L311.3 124.6 L311.7 127 L312.2 128 L312.7 119.6 L313.2 118.5 L313.7 118.3 L314.2 115.5 L314.7 116.2 L315.2 117.1 L315.7 115.9 L316.2 116.5 L316.7 115.1 L317.2 115.8 L317.7 112.3 L318.2 115.7 L318.7 114.3 L319.1 115.4 L319.6 114 L320.1 119 L320.6 117.4 L321.1 115.1 L321.6 116.6 L322.1 117.6 L322.6 119.5 L323.1 119.4 L323.6 116.8 L324.1 117.9 L324.6 114.6 L325.1 106.1 L325.6 101.7 L326.1 103.2 L326.5 105.5 L327 108.1 L327.5 110.7 L328 111.7 L328.5 111.8 L329 111.8 L329.5 111.8 L330 112.3"/>
+              <path class="plot-curve is-temp" pathLength="1" d="M34 206.1 L36.5 206 L38.9 202 L41.4 201.6 L43.9 201.7 L46.3 201.6 L48.8 201.5 L51.3 201.6 L53.7 201.7 L56.2 201.5 L58.7 201.6 L61.1 201.6 L63.6 201.5 L66.1 201.6 L68.5 201.6 L71 194.8 L73.5 193.7 L75.9 193.7 L78.4 193.8 L80.9 193.3 L83.3 193 L85.8 193 L88.3 192.9 L90.7 193 L93.2 193.2 L95.7 192.8 L98.1 192.7 L100.6 191.5 L103.1 191.7 L105.5 191.8 L108 191.6 L110.5 191.8 L112.9 192.1 L115.4 192.3 L117.9 192.5 L120.3 192.5 L122.8 192.8 L125.3 193 L127.7 189.9 L130.2 189.3 L132.7 189.5 L135.1 189.8 L137.6 189.8 L140.1 189.6 L142.5 189.8 L145 190 L147.5 189.7 L149.9 187 L152.4 186.9 L154.9 187.1 L157.3 186.7 L159.8 185 L162.3 185.4 L164.7 185.8 L167.2 181.2 L169.7 180.9 L172.1 181.4 L174.6 181.8 L177.1 181.7 L179.5 181.1 L182 181.1 L184.5 181.6 L186.9 181.3 L189.4 177.5 L191.9 177.4 L194.3 177.9 L196.8 178 L199.3 178.4 L201.7 178.9 L204.2 179.4 L206.7 179.5 L209.1 180 L211.6 180.5 L214.1 176.7 L216.5 173.8 L219 174.1 L221.5 174.6 L223.9 174.7 L226.4 174.8 L228.9 174 L231.3 174.2 L233.8 174.9 L236.3 175.3 L238.7 175.2 L241.2 175.7 L243.7 176.3 L246.1 176.8 L248.6 177.3 L251.1 177.8 L253.5 178.3 L256 178.7 L258.5 179.2 L260.9 179.6 L263.4 175.8 L265.9 170.3 L268.3 170.1 L270.8 170.5 L273.3 170.8 L275.7 170 L278.2 170.2 L280.7 170.7 L283.1 170.8 L285.6 171.3 L288.1 171.2 L290.5 171.7 L293 172.4 L295.5 172.2 L297.9 172.6 L300.4 173.3 L302.9 173.9 L305.3 174.4 L307.8 175 L310.3 174.9 L312.7 171.4 L315.2 171.6 L317.7 172.1 L320.1 172.5 L322.6 172.7 L325.1 172.7 L327.5 171.7 L330 172.4"/>
+              <text class="plot-title" x="34" y="156.7">Temperature (°C)</text>
+              <text class="plot-title" x="34" y="85.3">Voltage (V)</text>
+              <text class="plot-title" x="34" y="14">Current (A)</text>
+            </svg>
+            <figcaption>Drive cycle: current, voltage and temperature as a cell follows a driving profile.</figcaption>
+          </figure>
+        </div>
+        <p class="band-note">Illustrative data from simple cell models, not measurements.</p>
+      </div>
+    </section>
+
+    <section id="research" aria-labelledby="research-title">
+      <div class="wrap section-grid">
+        <h2 id="research-title">Research</h2>
+        <div>
+          <p class="intro">I work at the cell level, building machine learning that respects battery physics and testing it on battery types it has never seen.</p>
+          <ul class="research-list">
+            <li><strong>State of health from a short pulse.</strong> A small neural network with a physics-guided monotonicity penalty grades field-retired cells from a short pulse test. A cost-sensitive loss handles the imbalance between healthy and degraded cells, and every test holds out whole battery models. Submitted to the Journal of Power Sources.</li>
+            <li><strong>Impedance spectroscopy.</strong> Equivalent-circuit models fitted to impedance spectra of lithium-ion and lead-acid cells, corrected for temperature and open-circuit voltage, to estimate state of health. Impedance can also sense a cell's core temperature (IEEE Sensors 2025).</li>
+            <li><strong>State of charge.</strong> Physics-guided and explainable neural networks for the state of charge of lead-acid and lithium-ion batteries (IEEE Sensors 2025, Energies). The lithium-ion models were tested on EV drive cycles from &minus;10 to 25&nbsp;&deg;C.</li>
+            <li><strong>Forecasting.</strong> Transformer models that forecast a cell's long-term capacity fade from its early cycles.</li>
+            <li><strong>Careful evaluation.</strong> Leak-free grouped cross-validation, ablations, repeated seeds and paired statistical tests, so that reported gains are real.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="wrap section-grid">
+        <h2 id="skills-title">Skills</h2>
+        <dl class="skills">
+          <dt>Machine learning</dt>
+          <dd>PyTorch, TensorFlow (including Lite), scikit-learn; MLPs, CNNs, LSTMs, GRUs and transformers; physics-guided losses and monotonicity constraints; imbalanced regression; time-series forecasting</dd>
+          <dt>Evaluation</dt>
+          <dd>Grouped and nested cross-validation, ablations, permutation importance and partial dependence, multi-seed studies, Wilcoxon tests</dd>
+          <dt>Battery diagnosis</dt>
+          <dd>State of health, state of charge and remaining life; impedance spectroscopy; pulse testing; equivalent-circuit models; PyBaMM</dd>
+          <dt>Programming</dt>
+          <dd>Python (pandas, NumPy, SciPy, matplotlib), SQL, Git; MATLAB, Simulink and Simscape Battery; C and C++ on STM32; Java for Android</dd>
+          <dt>Lab equipment</dt>
+          <dd>Battery cyclers, potentiostats, electronic loads, programmable power supplies, NI data acquisition</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="wrap section-grid">
+        <h2 id="experience-title">Experience</h2>
+        <ul class="timeline">
+          <li><span class="years">2025 to 2026</span><p><span class="role">Research intern (Mitacs Accelerate)</span>, Cadex Electronics <span class="where">Python software that runs pulse, square-wave and capacity tests and logs the data to SQL; machine learning for state-of-health screening.</span></p></li>
+          <li><span class="years">2025 to now</span><p><span class="role">Graduate research assistant</span>, Simon Fraser University <span class="where">SMART Batteries research group. Battery diagnosis with machine learning: impedance spectroscopy, state of charge and capacity-fade forecasting.</span></p></li>
+          <li><span class="years">2023 to now</span><p><span class="role">Graduate teaching assistant</span>, Simon Fraser University and University of Victoria <span class="where">SFU: Data Structures and Algorithms (CMPT 307), Embedded Computer Systems, Energy Storage Systems, Power Electronics, Sustainable Energy Engineering Project. UVic: Microprocessor-Based Systems, Applied Electronics and Electrical Machine, Continuous Time Signals and Systems, Design and Communication Project.</span></p></li>
+          <li><span class="years">2023 to 2024</span><p><span class="role">Graduate research assistant</span>, University of Victoria <span class="where">A lightweight, explainable deep learning model, under 2,600 parameters, that predicts battery voltage under EV drive cycles.</span></p></li>
+          <li><span class="years">2023</span><p><span class="role">Embedded systems intern</span>, Teton Private Ltd, Bangladesh <span class="where">Portable ECG device: STM32 firmware and an Android app with an on-device TensorFlow Lite model.</span></p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="wrap section-grid">
+        <h2 id="projects-title">Projects</h2>
+        <ul class="project-list">
+          <li>
+            <h3>EIS-based health estimation with temperature and OCV compensation</h3>
+            <p>Fits an equivalent-circuit model to each impedance spectrum, then corrects the fitted parameters for temperature and open-circuit voltage, so that tests run under different conditions can be compared when estimating state of health.</p>
+          </li>
+          <li>
+            <h3>SoC and SoH estimation from drive cycles</h3>
+            <p>Machine learning models that estimate a cell's state of charge and state of health from the voltage, current and temperature measured while it follows driving profiles.</p>
+          </li>
+          <li>
+            <h3>On-device state-of-health estimator</h3>
+            <p class="status">In progress</p>
+            <p>An STM32 board that measures a cell's voltage, current, temperature and impedance, then runs a small neural network on the board itself to estimate the cell's health.</p>
+            <p class="tools">STM32, C, PyTorch, ONNX</p>
+          </li>
+          <li>
+            <h3>Formula SAE electric race car</h3>
+            <p class="status">Formula SAE Japan 2019, 16th of 28 teams</p>
+            <p>Electrical team lead for Bangladesh's first Formula SAE electric car. Worked on the ECU, motor controller and battery management system.</p>
+          </li>
+          <li>
+            <h3>Portable ECG device</h3>
+            <p class="status">Embedded systems internship, Teton, 2023</p>
+            <p>An STM32 board records the ECG and streams it to an Android app, which plots it in real time and runs a TensorFlow Lite model that flags atrial fibrillation.</p>
+            <p class="tools">STM32, C, Java (Android), TensorFlow Lite</p>
+          </li>
+          <li>
+            <h3>EV charging scheduling with reinforcement learning</h3>
+            <p>A custom OpenAI Gym environment and a deep reinforcement learning agent that schedules charging at an EV charging station to maximize profit.</p>
+            <p class="tools">Python, OpenAI Gym. <a href="https://colab.research.google.com/drive/1TrXpcytwPn2ZHJXXxpYEhnaOYXERcHZy?usp=sharing">Notebook on Google Colab</a></p>
+          </li>
+          <li>
+            <h3>Disaster-response drone</h3>
+            <p class="status">4th of 50+ teams, IEEE SS12 2018, Sri Lanka</p>
+            <p>A drone with a robotic arm and gas and flame sensors that streams its readings to a server over MQTT.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <div class="wrap section-grid">
+        <h2 id="publications-title">Publications</h2>
+        <div>
+          <!-- EDIT: newest first. To add a paper, copy a whole line that starts with <li> and ends with </li>. -->
+          <ul class="pubs">
+            <li>Monotonicity-Regularized Neural Network Screening: Rapid State-of-Health Assessment of Lithium-Ion Cells with Short Pulse. <span class="venue">Submitted to Journal of Power Sources</span>, 2026.</li>
+            <li>State of Charge Estimation of Batteries using Physics Guided Neural Network and Sensor Data. <span class="venue">IEEE Sensors 2025</span>, Vancouver.</li>
+            <li>Battery Core Temperature Sensing Using Electrochemical Impedance Spectroscopy and Data-driven Regression: A Comparative Evaluation. <span class="venue">IEEE Sensors 2025</span>, Vancouver.</li>
+            <li>State of Charge Estimation for Electric Vehicle Battery Management Systems Using the Hybrid Recurrent Learning Approach with Explainable Artificial Intelligence. <span class="venue">Energies</span>.</li>
+            <li>Three computer vision papers on deep learning for medical and agricultural images, in <span class="venue">Expert Systems with Applications</span>, <span class="venue">IEEE Access</span> and <span class="venue">Sensors</span>.</li>
+          </ul>
+          <p class="talks">Talks: CSME International Congress 2026, University of British Columbia; IEEE Sensors 2025, Vancouver.</p>
+          <p><a href="https://scholar.google.ca/citations?user=Y1ADMQIAAAAJ&amp;hl=en">All papers on Google Scholar</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <div class="wrap section-grid">
+        <h2 id="education-title">Education</h2>
+        <ul class="timeline">
+          <li><span class="years">2025 to now</span><p><span class="role">PhD, Sustainable Energy Engineering</span>, Simon Fraser University <span class="where">Expected to finish in 2028</span></p></li>
+          <li><span class="years">2023 to 2024</span><p><span class="role">MASc, Electrical and Computer Engineering</span>, University of Victoria <span class="where">Coursework: Optimization for Machine Learning, Computer Vision, Deep Reinforcement Learning, Data Analysis and Pattern Recognition, Applied Data Analysis</span></p></li>
+          <li><span class="years">2017 to 2022</span><p><span class="role">BSc, Electrical and Computer Engineering</span>, Rajshahi University of Engineering and Technology</p></li>
+          <li><span class="years">2026</span><p><span class="role">Second runner-up</span>, SEE Grad 2026 research competition, Simon Fraser University</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap section-grid">
+        <h2 id="contact-title">Contact</h2>
+        <div>
+          <ul class="contact-list">
+            <li><a href="mailto:saleh@salehshahriar.com">saleh@salehshahriar.com</a></li>
+            <!-- EDIT: to remove a profile, delete its whole line. -->
+            <li><a href="https://www.linkedin.com/in/saleh16/">LinkedIn</a></li>
+            <li><a href="https://github.com/saleh-md-shahriar">GitHub</a></li>
+            <li><a href="https://scholar.google.ca/citations?user=Y1ADMQIAAAAJ&amp;hl=en">Google Scholar</a></li>
+          </ul>
+          <p class="affiliation">Based in British Columbia, Canada.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Saleh Mohammed Shahriar</p>
+    </div>
+  </footer>
+</body>
+</html>
